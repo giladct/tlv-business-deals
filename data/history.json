@@ -20050,5 +20050,65 @@
     "country": "Kenya",
     "price_usd": 2915,
     "date": "2026-11-27"
+  },
+  {
+    "destination": "Toronto",
+    "country": "Canada",
+    "price_usd": 3353,
+    "date": "2026-11-28"
+  },
+  {
+    "destination": "Bangkok",
+    "country": "Thailand",
+    "price_usd": 2127,
+    "date": "2026-11-28"
+  },
+  {
+    "destination": "Singapore",
+    "country": "Singapore",
+    "price_usd": 2937,
+    "date": "2026-11-28"
+  },
+  {
+    "destination": "Bali",
+    "country": "Indonesia",
+    "price_usd": 3749,
+    "date": "2026-11-28"
+  },
+  {
+    "destination": "Sydney",
+    "country": "Australia",
+    "price_usd": 5516,
+    "date": "2026-11-28"
+  },
+  {
+    "destination": "Cape Town",
+    "country": "South Africa",
+    "price_usd": 3201,
+    "date": "2026-11-28"
+  },
+  {
+    "destination": "Johannesburg",
+    "country": "South Africa",
+    "price_usd": 2237,
+    "date": "2026-11-28"
+  },
+  {
+    "destination": "Maldives",
+    "country": "Maldives",
+    "price_usd": 1129,
+    "date": "2026-11-28"
+  },
+  {
+    "destination": "Nairobi",
+    "country": "Kenya",
+    "price_usd": 2806,
+    "date": "2026-11-28"
+  },
+  {
+    "destination": "Beijing",
+    "country": "China",
+    "price_usd": 3129,
+    "date": "2026-11-28"
   }
 ]
