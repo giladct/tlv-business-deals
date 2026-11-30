@@ -20110,5 +20110,17 @@
     "country": "China",
     "price_usd": 3129,
     "date": "2026-11-28"
+  },
+  {
+    "destination": "Los Angeles",
+    "country": "USA",
+    "price_usd": 3137,
+    "date": "2026-11-30"
+  },
+  {
+    "destination": "Johannesburg",
+    "country": "South Africa",
+    "price_usd": 2237,
+    "date": "2026-11-30"
   }
 ]
