@@ -20350,5 +20350,65 @@
     "country": "Argentina",
     "price_usd": 3013,
     "date": "2026-12-03"
+  },
+  {
+    "destination": "Tokyo",
+    "country": "Japan",
+    "price_usd": 3210,
+    "date": "2026-12-04"
+  },
+  {
+    "destination": "Hong Kong",
+    "country": "Hong Kong",
+    "price_usd": 3032,
+    "date": "2026-12-04"
+  },
+  {
+    "destination": "Seoul",
+    "country": "South Korea",
+    "price_usd": 3347,
+    "date": "2026-12-04"
+  },
+  {
+    "destination": "Bali",
+    "country": "Indonesia",
+    "price_usd": 3686,
+    "date": "2026-12-04"
+  },
+  {
+    "destination": "Delhi",
+    "country": "India",
+    "price_usd": 1976,
+    "date": "2026-12-04"
+  },
+  {
+    "destination": "Johannesburg",
+    "country": "South Africa",
+    "price_usd": 2313,
+    "date": "2026-12-04"
+  },
+  {
+    "destination": "Nairobi",
+    "country": "Kenya",
+    "price_usd": 3024,
+    "date": "2026-12-04"
+  },
+  {
+    "destination": "Sao Paulo",
+    "country": "Brazil",
+    "price_usd": 3097,
+    "date": "2026-12-04"
+  },
+  {
+    "destination": "Buenos Aires",
+    "country": "Argentina",
+    "price_usd": 3012,
+    "date": "2026-12-04"
+  },
+  {
+    "destination": "Shanghai",
+    "country": "China",
+    "price_usd": 2839,
+    "date": "2026-12-04"
   }
 ]
