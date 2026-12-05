@@ -307,7 +307,7 @@ let oldP=null;
 function loadOld(){if(!D5||!D5.old)return Promise.resolve();if(!oldP)oldP=(async()=>{try{const r=await (await fetch("radar5_old.json?v="+Math.floor(Date.now()/300000))).json();await decodeInto(r.f,0);D5.old=0}catch(e){oldP=null}})();return oldP}
 async function loadB(){
   try{D5=await (await fetch("radar5.json?v="+Math.floor(Date.now()/300000))).json()}catch(e){$("mtimeB").textContent="שגיאה בטעינת העננים";return}
-  codes5=new Uint8Array(D5.n*cells);await decodeInto(D5.f,D5.off||0);
+  codes5=new Uint8Array(D5.n*cells);await decodeInto(D5.f,D5.n-D5.f.length);
   D5.f=null;computeFlow();setRange(144);series();draw();setTimeout(loadOld,1500)}
 async function chooseRange(r){if(!D5)return;stopB();if(r>144&&D5.old)await loadOld();setRange(r)}
 function setRange(r){rangeB=r;const sl=$("tsl");sl.max=r-1+FCN;sl.value=r-1;posB=D5?D5.n-1:0;fk=0;const tn=$("tnow");tn.style.left="calc(8px + (100% - 16px) * "+((r-1)/(r-1+FCN))+")";tn.style.transform="translateX(-50%)";if(D5){$("tsta").textContent=tfull(D5.t0+(D5.n-r+1)*D5.dt);tn.textContent=tfull(D5.t0+D5.n*D5.dt);$("tend").textContent=tfull(D5.t0+(D5.n+FCN)*D5.dt)}for(const id of ["rng","rngC"])[...$(id).children].forEach(b=>b.className=+b.dataset.r===r?"on":"");{const sl=$("tslC");sl.max=r-1+FCN;sl.value=r-1;const tn=$("tnowC");tn.style.left="calc(8px + (100% - 16px) * "+((r-1)/(r-1+FCN))+")";tn.style.transform="translateX(-50%)";
