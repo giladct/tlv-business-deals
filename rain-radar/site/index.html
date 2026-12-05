@@ -26,7 +26,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.4 system-ui,-app
 .mleg{position:absolute;left:6px;bottom:6px;display:flex;flex-direction:column-reverse;gap:1px;background:rgba(255,255,255,.72);border-radius:6px;padding:3px 5px;font-size:10px;line-height:1.15;color:#16202a;direction:ltr;pointer-events:none}
 .mleg div{display:flex;align-items:center;gap:4px}
 .mleg i{display:block;width:14px;height:10px;border-radius:2px}
-.mleg .u{font-weight:700;justify-content:center}
+.mleg .u{font-weight:700;justify-content:center;text-align:center;white-space:nowrap}
 .mlegs{position:absolute;left:6px;bottom:6px;display:flex;gap:4px;align-items:flex-end}.mlegs .mleg{position:static}
 .srow{display:flex;align-items:center;gap:6px;direction:ltr}.srow span{font-size:16px;width:20px;text-align:center}.srow input{flex:1;min-width:0}
 .attr{left:auto;right:6px;bottom:6px;font-size:10px;opacity:.75;padding:1px 6px}
@@ -335,6 +335,7 @@ function drawC(){if(!D||!D5||!codes5)return;
   const e=n,st=fk?n:Math.max(0,Math.min(n,Math.round((tB-D.t0)/D.dt)));
   accC=blur(st<e?getAccE(e,st):bufA());rateC=F;paintCombo(cvC,cxC,ocC,ocC2,accC,F,tB);drawArrows(cxC,cvC);
   const b1=$("mtimeC");b1.style.background=fk?"rgba(194,65,12,.9)":"";
+  {const u=$("legC1").querySelector(".u");if(u){const hv=st<e?Math.round((e-st)/SPH*10)/10:0;u.innerHTML='מ"מ מצטבר<br>ב-'+hv+' שעות'}}
   const dm=fk?fk*5:-(D5.n-1-posB)*5,am=Math.abs(dm),hh=Math.floor(am/60),mm=am%60;
   const rel=am===0?"":(dm<0?"לפני ":"בעוד ")+(am<60?am+" דק׳":mm===0?(hh===1?"שעה":hh+" שעות"):hh+":"+String(mm).padStart(2,"0")+" שעות");
   b1.textContent=tfull(tB)+(rel?" · "+rel:"");
@@ -345,7 +346,7 @@ function draw(){drawWins();
 }
 function legendC(){const mk=(id,u,vals,col)=>{const el=$(id);el.textContent="";const t=document.createElement("div");t.className="u";t.textContent=u;
     vals.forEach(v=>{const c=col(v),d=document.createElement("div"),i=document.createElement("i");i.style.background="rgb("+c.slice(0,3).map(Math.round)+")";d.appendChild(i);d.appendChild(document.createTextNode(v));el.appendChild(d)});el.appendChild(t)};
-  if(!$("legC1").firstChild){mk("legC1",'💧 מ"מ',[.5,1,2,5,10,20,30,50,80],v=>BLUE[accBand(v)]);mk("legC2",'☁️ מ"מ/ש׳',[.2,1,2,6,13,24,40,100,200],rateColor)}}
+  if(!$("legC1").firstChild){mk("legC1",'מ"מ מצטבר',[.5,1,2,5,10,20,30,50,80],v=>BLUE[accBand(v)]);mk("legC2",'מ"מ לשעה',[.2,1,2,6,13,24,40,100,200],rateColor)}}
 function legend(){legendC();
   const mk=(id,u,vals,col)=>{const el=$(id);el.textContent="";const t=document.createElement("div");t.className="u";t.textContent=u;el.appendChild(t);
     vals.forEach(v=>{const c=col(v),d=document.createElement("div"),i=document.createElement("i");i.style.background="rgb("+c.slice(0,3).map(Math.round)+")";d.appendChild(i);d.appendChild(document.createTextNode(v));el.appendChild(d)});el.appendChild(t)};
