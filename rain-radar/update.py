@@ -73,8 +73,11 @@ for k in range(N5):
     else: f5.append(codes[i])
 def png64(a):
     b = io.BytesIO(); Image.fromarray(a, "L").save(b, "PNG", optimize=True); return base64.b64encode(b.getvalue()).decode()
-json.dump({"t0": epoch(slot_t(last) - (N5 - 1) * STEP), "dt": 300, "n": N5, "w": w, "h": h, "lo": LO, "q": Q, "miss": miss5, "f": [png64(a) for a in f5]},
+OFF = N5 - 144                       # the page first loads only the newest 12 hours; the older part is fetched in the background
+enc5 = [png64(a) for a in f5]
+json.dump({"t0": epoch(slot_t(last) - (N5 - 1) * STEP), "dt": 300, "n": N5, "off": OFF, "old": 1, "w": w, "h": h, "lo": LO, "q": Q, "miss": miss5, "f": enc5[OFF:]},
           open(os.path.join(SITE, "radar5.json"), "w"), separators=(",", ":"))
+json.dump({"f": enc5[:OFF]}, open(os.path.join(SITE, "radar5_old.json"), "w"), separators=(",", ":"))
 
 # ---- radar.json: 504 steps of 20 minutes (mean of 4 frames) = 7 days ending 5 minutes after the latest frame
 n = 504; end_t = slot_t(last) + STEP; start = end_t - dt.timedelta(hours=168)
@@ -91,4 +94,4 @@ geo = {"lonW": ims.W + X0 / ims.SZ * (ims.E_ - ims.W), "lonE": ims.W + X1 / ims.
 geo["latN"] = ims.unpx(X0, Y0)[0]; geo["latS"] = ims.unpx(X0, Y1)[0]
 json.dump({"t0": epoch(start), "dt": 1200, "n": n, "w": w, "h": h, "lo": LO, "q": Q, "geo": geo, "miss": miss, "f": fs},
           open(os.path.join(SITE, "radar.json"), "w"), separators=(",", ":"))
-print("written", {f: os.path.getsize(os.path.join(SITE, f)) for f in ("radar.json", "radar5.json")}, "missing steps", len(miss), "missing 5-min", len(miss5))
+print("written", {f: os.path.getsize(os.path.join(SITE, f)) for f in ("radar.json", "radar5.json", "radar5_old.json")}, "missing steps", len(miss), "missing 5-min", len(miss5))
