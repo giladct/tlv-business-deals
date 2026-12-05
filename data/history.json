@@ -20410,5 +20410,29 @@
     "country": "China",
     "price_usd": 2839,
     "date": "2026-12-04"
+  },
+  {
+    "destination": "New York",
+    "country": "USA",
+    "price_usd": 2980,
+    "date": "2026-12-05"
+  },
+  {
+    "destination": "Los Angeles",
+    "country": "USA",
+    "price_usd": 3694,
+    "date": "2026-12-05"
+  },
+  {
+    "destination": "Mumbai",
+    "country": "India",
+    "price_usd": 1898,
+    "date": "2026-12-05"
+  },
+  {
+    "destination": "Cape Town",
+    "country": "South Africa",
+    "price_usd": 3149,
+    "date": "2026-12-05"
   }
 ]
