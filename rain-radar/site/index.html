@@ -339,7 +339,12 @@ function drawC(){if(!D||!D5||!codes5)return;
   const e=n,st=fk?n:Math.max(0,Math.min(n,Math.round((tB-D.t0)/D.dt)));
   accC=blur(st<e?getAccE(e,st):bufA());rateC=F;paintCombo(cvC,cxC,ocC,ocC2,accC,F,tB);drawArrows(cxC,cvC);
   const b1=$("mtimeC");b1.style.background=fk?"rgba(194,65,12,.9)":"";
-  {const u=$("legC1").querySelector(".u");if(u){const hv=st<e?Math.round((e-st)/SPH*10)/10:0;u.innerHTML='מ"מ מצטבר<br>ב-'+hv+' שעות'}}
+  {const hv=st<e?Math.round((e-st)/SPH*10)/10:0;let mx=0;for(let i=0;i<cells;i++)if(accC[i]>mx)mx=accC[i];
+   const el=$("legC1");el.textContent="";const vals=[.5,1,2,5,10,20,30,50,80,120].filter(v=>v<mx*.9);
+   const top=mx>=.5?(mx<10?Math.round(mx*10)/10:Math.round(mx)):null;if(top!==null)vals.push(top);
+   vals.forEach(v=>{const c=BLUE[Math.max(0,accBand(v))],d=document.createElement("div"),i=document.createElement("i");i.style.background="rgb("+c.join(",")+")";d.appendChild(i);d.appendChild(document.createTextNode(v));el.appendChild(d)});
+   if(!vals.length){const d=document.createElement("div");d.textContent="—";el.appendChild(d)}
+   const u=document.createElement("div");u.className="u";u.innerHTML='מ"מ מצטבר<br>ב-'+hv+' שעות';el.appendChild(u)}
   const dm=fk?fk*5:-(D5.n-1-posB)*5,am=Math.abs(dm),hh=Math.floor(am/60),mm=am%60;
   const rel=am===0?"":(dm<0?"לפני ":"בעוד ")+(am<60?am+" דק׳":mm===0?(hh===1?"שעה":hh+" שעות"):hh+":"+String(mm).padStart(2,"0")+" שעות");
   b1.textContent=tfull(tB)+(rel?" · "+rel:"");
@@ -350,7 +355,7 @@ function draw(){drawWins();
 }
 function legendC(){const mk=(id,u,vals,col)=>{const el=$(id);el.textContent="";const t=document.createElement("div");t.className="u";t.textContent=u;
     vals.forEach(v=>{const c=col(v),d=document.createElement("div"),i=document.createElement("i");i.style.background="rgb("+c.slice(0,3).map(Math.round)+")";d.appendChild(i);d.appendChild(document.createTextNode(v));el.appendChild(d)});el.appendChild(t)};
-  if(!$("legC1").firstChild){mk("legC1",'מ"מ מצטבר',[.5,1,2,5,10,20,30,50,80],v=>BLUE[accBand(v)]);mk("legC2",'מ"מ לשעה',[.2,1,2,6,13,24,40,100,200],rateColor)}}
+  if(!$("legC2").firstChild){mk("legC2",'מ"מ לשעה',[.2,1,2,6,13,24,40,100,200],rateColor)}}
 function legend(){legendC();
   const mk=(id,u,vals,col)=>{const el=$(id);el.textContent="";const t=document.createElement("div");t.className="u";t.textContent=u;el.appendChild(t);
     vals.forEach(v=>{const c=col(v),d=document.createElement("div"),i=document.createElement("i");i.style.background="rgb("+c.slice(0,3).map(Math.round)+")";d.appendChild(i);d.appendChild(document.createTextNode(v));el.appendChild(d)});el.appendChild(t)};
