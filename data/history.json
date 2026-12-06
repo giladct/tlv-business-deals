@@ -20434,5 +20434,29 @@
     "country": "South Africa",
     "price_usd": 3149,
     "date": "2026-12-05"
+  },
+  {
+    "destination": "Los Angeles",
+    "country": "USA",
+    "price_usd": 3694,
+    "date": "2026-12-06"
+  },
+  {
+    "destination": "Chicago",
+    "country": "USA",
+    "price_usd": 3367,
+    "date": "2026-12-06"
+  },
+  {
+    "destination": "Phuket",
+    "country": "Thailand",
+    "price_usd": 3127,
+    "date": "2026-12-06"
+  },
+  {
+    "destination": "Bali",
+    "country": "Indonesia",
+    "price_usd": 3750,
+    "date": "2026-12-06"
   }
 ]
