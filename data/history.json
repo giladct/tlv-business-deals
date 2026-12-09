@@ -20638,5 +20638,107 @@
     "country": "Malaysia",
     "price_usd": 3413,
     "date": "2026-12-08"
+  },
+  {
+    "destination": "New York",
+    "country": "USA",
+    "price_usd": 3147,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Los Angeles",
+    "country": "USA",
+    "price_usd": 3577,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Bangkok",
+    "country": "Thailand",
+    "price_usd": 2854,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Phuket",
+    "country": "Thailand",
+    "price_usd": 3264,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Tokyo",
+    "country": "Japan",
+    "price_usd": 3210,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Singapore",
+    "country": "Singapore",
+    "price_usd": 3045,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Hong Kong",
+    "country": "Hong Kong",
+    "price_usd": 3032,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Seoul",
+    "country": "South Korea",
+    "price_usd": 3347,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Bali",
+    "country": "Indonesia",
+    "price_usd": 3744,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Mumbai",
+    "country": "India",
+    "price_usd": 1898,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Delhi",
+    "country": "India",
+    "price_usd": 2152,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Melbourne",
+    "country": "Australia",
+    "price_usd": 5909,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Johannesburg",
+    "country": "South Africa",
+    "price_usd": 2534,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Maldives",
+    "country": "Maldives",
+    "price_usd": 1126,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Nairobi",
+    "country": "Kenya",
+    "price_usd": 2806,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Buenos Aires",
+    "country": "Argentina",
+    "price_usd": 3220,
+    "date": "2026-12-09"
+  },
+  {
+    "destination": "Shanghai",
+    "country": "China",
+    "price_usd": 3027,
+    "date": "2026-12-09"
   }
 ]
