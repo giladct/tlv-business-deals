@@ -20950,5 +20950,131 @@
     "country": "Argentina",
     "price_usd": 3604,
     "date": "2026-12-11"
+  },
+  {
+    "destination": "New York",
+    "country": "USA",
+    "price_usd": 2550,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Los Angeles",
+    "country": "USA",
+    "price_usd": 3672,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Miami",
+    "country": "USA",
+    "price_usd": 3620,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Chicago",
+    "country": "USA",
+    "price_usd": 3730,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Bangkok",
+    "country": "Thailand",
+    "price_usd": 2470,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Phuket",
+    "country": "Thailand",
+    "price_usd": 3263,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Singapore",
+    "country": "Singapore",
+    "price_usd": 3267,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Hong Kong",
+    "country": "Hong Kong",
+    "price_usd": 3032,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Bali",
+    "country": "Indonesia",
+    "price_usd": 3692,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Mumbai",
+    "country": "India",
+    "price_usd": 1898,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Delhi",
+    "country": "India",
+    "price_usd": 2276,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Sydney",
+    "country": "Australia",
+    "price_usd": 5269,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Cape Town",
+    "country": "South Africa",
+    "price_usd": 3149,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Johannesburg",
+    "country": "South Africa",
+    "price_usd": 2380,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Maldives",
+    "country": "Maldives",
+    "price_usd": 1154,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Nairobi",
+    "country": "Kenya",
+    "price_usd": 2805,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Sao Paulo",
+    "country": "Brazil",
+    "price_usd": 2645,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Buenos Aires",
+    "country": "Argentina",
+    "price_usd": 3604,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Shanghai",
+    "country": "China",
+    "price_usd": 3082,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Beijing",
+    "country": "China",
+    "price_usd": 3027,
+    "date": "2026-12-12"
+  },
+  {
+    "destination": "Kuala Lumpur",
+    "country": "Malaysia",
+    "price_usd": 3429,
+    "date": "2026-12-12"
   }
 ]
