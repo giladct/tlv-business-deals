@@ -21262,5 +21262,41 @@
     "country": "China",
     "price_usd": 2970,
     "date": "2026-12-14"
+  },
+  {
+    "destination": "Bangkok",
+    "country": "Thailand",
+    "price_usd": 2191,
+    "date": "2026-12-16"
+  },
+  {
+    "destination": "Phuket",
+    "country": "Thailand",
+    "price_usd": 2702,
+    "date": "2026-12-16"
+  },
+  {
+    "destination": "Melbourne",
+    "country": "Australia",
+    "price_usd": 5831,
+    "date": "2026-12-16"
+  },
+  {
+    "destination": "Johannesburg",
+    "country": "South Africa",
+    "price_usd": 2634,
+    "date": "2026-12-16"
+  },
+  {
+    "destination": "Maldives",
+    "country": "Maldives",
+    "price_usd": 1158,
+    "date": "2026-12-16"
+  },
+  {
+    "destination": "Shanghai",
+    "country": "China",
+    "price_usd": 2975,
+    "date": "2026-12-16"
   }
 ]
