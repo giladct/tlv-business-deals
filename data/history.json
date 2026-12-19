@@ -21298,5 +21298,29 @@
     "country": "China",
     "price_usd": 2975,
     "date": "2026-12-16"
+  },
+  {
+    "destination": "Phuket",
+    "country": "Thailand",
+    "price_usd": 1155,
+    "date": "2026-12-19"
+  },
+  {
+    "destination": "Johannesburg",
+    "country": "South Africa",
+    "price_usd": 1155,
+    "date": "2026-12-19"
+  },
+  {
+    "destination": "Sao Paulo",
+    "country": "Brazil",
+    "price_usd": 1155,
+    "date": "2026-12-19"
+  },
+  {
+    "destination": "Kuala Lumpur",
+    "country": "Malaysia",
+    "price_usd": 1155,
+    "date": "2026-12-19"
   }
 ]
