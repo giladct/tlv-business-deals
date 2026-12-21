@@ -21322,5 +21322,11 @@
     "country": "Malaysia",
     "price_usd": 1155,
     "date": "2026-12-19"
+  },
+  {
+    "destination": "Seoul",
+    "country": "South Korea",
+    "price_usd": 3388,
+    "date": "2026-12-21"
   }
 ]
