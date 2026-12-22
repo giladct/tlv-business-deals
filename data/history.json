@@ -21328,5 +21328,11 @@
     "country": "South Korea",
     "price_usd": 3388,
     "date": "2026-12-21"
+  },
+  {
+    "destination": "Toronto",
+    "country": "Canada",
+    "price_usd": 3761,
+    "date": "2026-12-22"
   }
 ]
